@@ -10,23 +10,23 @@ class Devlanes < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.1/devlanes-0.16.1-aarch64-apple-darwin.tar.gz"
-      sha256 "3bfbe8d065b6cba3c79730bb55572345d1d26737b65fb35fcbcdb17292df301c"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.2/devlanes-0.16.2-aarch64-apple-darwin.tar.gz"
+      sha256 "62ebefb4245a4f151d5c79a18e0b5526e388b61cb69f189ceee6cfd925526543"
     end
     on_intel do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.1/devlanes-0.16.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5f23305405030431d43f6ff696d2c77d8f3f2798d84d91e4ccf470c77ac00a15"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.2/devlanes-0.16.2-x86_64-apple-darwin.tar.gz"
+      sha256 "b921614d409338e4ab47d51d32bf65bcfa0daf1200c73a11affd88796758ef05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.1/devlanes-0.16.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eab4faa571d740d0abda23a7aa4b25f6bceaae30fccf777ff649e453194568ef"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.2/devlanes-0.16.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a273133c3abdd7f0ae27cfefc487824a33aed521120af3b36c2ba26b0f92d36a"
     end
     on_intel do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.1/devlanes-0.16.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1715bdd10fd6ea955662a173b4fa9a711b473315e1888a8c9b84dfcdceb6652f"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.16.2/devlanes-0.16.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ebad06db41a510d9e6e5aa808266ba70ae30aa7d34e96cf72d4dc79ca56a57d2"
     end
   end
 
