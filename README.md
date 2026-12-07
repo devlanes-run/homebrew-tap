@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formula for [devlanes](https://github.com/devlanes-run/devlanes) on macOS and Linux.
+Homebrew formula for [devlanes](https://devlanes.run/) on macOS and Linux.
 
 ```sh
 brew install devlanes-run/tap/devlanes
