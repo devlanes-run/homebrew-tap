@@ -1,5 +1,5 @@
 class Devlanes < Formula
-  desc "Development environments in Git worktree lanes"
+  desc "Run your dev stack per Git worktree and open it on localhost"
   homepage "https://devlanes.run"
   license "Apache-2.0"
 
@@ -10,23 +10,23 @@ class Devlanes < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.17.0/devlanes-0.17.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ee69ca62ab7fe9dd41de8ba09ec443fc63b8941a63c881526df7c41c269df3de"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.18.0/devlanes-0.18.0-aarch64-apple-darwin.tar.gz"
+      sha256 "11382ed1d8a74c70dfa4a2a6ef42dd2209bed486647f39037b5b48d7f6f521a0"
     end
     on_intel do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.17.0/devlanes-0.17.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ce5a82a2b7da6ec978dae3f71204c402d8ed420aab4043dafa2e1cde8a84e5d8"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.18.0/devlanes-0.18.0-x86_64-apple-darwin.tar.gz"
+      sha256 "644bf04b6e257fc2efddbd5d0f6c021e5328d12dc720fb4f99e4028a98ab89f6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.17.0/devlanes-0.17.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "67a4bc0ca0168dc1fdf8cfeb3929a3441d9b652b7041096bf449f0700ef12260"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.18.0/devlanes-0.18.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "21cd3d9c569c8194a36f10fdad95ea6a693d8b6c9d8fb68719803f1760beebd9"
     end
     on_intel do
-      url "https://github.com/devlanes-run/devlanes/releases/download/v0.17.0/devlanes-0.17.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf4be2af0b36a00428572f3e12bd1bb0bc9e7cfa90621231deb2aa3c15a56fca"
+      url "https://github.com/devlanes-run/devlanes/releases/download/v0.18.0/devlanes-0.18.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d14ec8efc4dba18999fb88a981e8e9f4ac3958819523de40e1029d0d597aa2b7"
     end
   end
 
